@@ -11,13 +11,13 @@
     "greeting": "Xin chào! 👋",
     "iam": "Tôi là",
     "title": "Software Engineering tại Việt Nam",
-    "description": "Tôi là sinh viên năm 4 ngành Kỹ thuật Phần mềm, luôn tìm cách áp dụng kiến thức đã học vào các dự án thực tế và đồ án môn học.",
+    "description": "Sinh viên Công nghệ Phần mềm tại HUTECH với 3 tháng kinh nghiệm thực tập Full Stack Developer qua các dự án thực tế, luôn nỗ lực xây dựng những sản phẩm phần mềm chất lượng và phát triển lâu dài trong lĩnh vực CNTT.",
     "viewPortfolio": "Xem Portfolio",
-    "downloadCV": "Tải CV",
+    "downloadCV": "Xem CV",
     "stats": {
-      "skills": "Kỹ năng: C++, C#, Java, JavaScript",
+      "skills": "Kỹ năng: C#, Java, JavaScript",
       "projects": "Đồ án: 10+ dự án",
-      "achievement": "Học lực: Giỏi"
+      "achievement": "GPA: 3.5 / 4.0"
     }
   },
   "services": {
@@ -28,7 +28,7 @@
     "items": {
       "webDev": {
         "title": "Website Development",
-        "description": "Xây dựng website và ứng dụng web với ASP.NET Core, PHP, REST API; tập trung vào cấu trúc rõ ràng, hiệu năng và khả năng mở rộng."
+        "description": "Xây dựng website và ứng dụng web với ASP.NET Core, Node.js, React, REST API; tập trung vào cấu trúc rõ ràng, hiệu năng và khả năng mở rộng."
       },
       "mobileDev": {
         "title": "Mobile App Development",
@@ -43,7 +43,7 @@
   "about": {
     "badge": "Về tôi",
     "title": "<accent>Võ Thành Luận</accent> là ai?",
-    "description": "Tôi là sinh viên năm 4 ngành Kỹ thuật Phần mềm, có niềm đam mê với phát triển ứng dụng web, app di động và hệ thống backend. Trong quá trình học tập, tôi đã tham gia nhiều đồ án và dự án cá nhân nhằm áp dụng kiến thức lý thuyết vào thực tế, đồng thời không ngừng học hỏi các công nghệ mới để nâng cao kỹ năng chuyên môn.",
+    "description": "Tôi là sinh viên ngành Công nghệ Phần mềm tại HUTECH với 3 tháng kinh nghiệm thực tập Full Stack Developer qua nhiều dự án thực tế. Tôi có niềm đam mê phát triển ứng dụng web, app di động và hệ thống backend, đồng thời không ngừng học hỏi các công nghệ mới để tích lũy kinh nghiệm và phát triển lâu dài trong lĩnh vực CNTT.",
     "downloadCV": "Xem CV",
     "viewCV": "Xem CV",
     "skillTags": ["Business Analyst", "Web Development", "Application Development", "UI/UX Design"],
@@ -133,7 +133,7 @@
     "email": "luandangnhap@gmail.com",
     "phone": "+84 392 574 033",
     "location": "Thành phố Hồ Chí Minh, Việt Nam",
-    "copyright": "© 2025 Thành Luận. All rights reserved.",
+    "copyright": "© 2026 Võ Thành Luận. All rights reserved.",
     "privacy": "Chính sách bảo mật",
     "terms": "Điều khoản dịch vụ"
   },

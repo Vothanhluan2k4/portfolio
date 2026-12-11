@@ -7,7 +7,7 @@ export const portfolioDataEN: PortfolioData = {
       icon: "Code",
       title: "Website Development",
       description:
-        "Building websites and web applications with ASP.NET Core, PHP, REST API; focusing on clear structure, performance, and scalability.",
+        "Building websites and web applications with ASP.NET Core, Node.js, React, REST API; focusing on clear structure, performance, and scalability.",
     },
     {
       id: 2,
@@ -35,21 +35,22 @@ export const portfolioDataEN: PortfolioData = {
       "demoUrl": "https://www.lunquiz.site/",
       "tags": ["React", "TypeScript", "Node.js", "Socket.IO", "Game", "Real-time", "Education", "UI/UX"],
       "details": {
-        "description": "LunQuiz is a real-time online quiz platform with a modern design. The system allows users to create quizzes, join room-based quizzes, and participate in competitive 1vs1 or 2vs2 PvP matches ranked by a thrilling Elo rating system.",
-        "currentStatus": "The project has completed its core features, including real-time multiplayer gameplay via WebSockets, an Elo ranking system, and a powerful Admin Dashboard.",
+        "description": "LunQuiz is a real-time competitive quiz platform with a modern design. The system allows users to create custom rooms, join via room code, and compete in PvP 1vs1 or 2vs2 matches ranked by an Elo rating system with AI behavioral matchmaking.",
+        "currentStatus": "The project has completed all core features, including real-time multiplayer gameplay via Socket.IO & Redis, AI behavioral matchmaking, server-side anti-cheat, an Elo ranking system, and a powerful Admin Dashboard.",
         "objectives": [
           "Build a smooth and highly interactive online quiz platform",
-          "Implement a real-time PvP matchmaking system",
-          "Calculate and rank players fairly through an Elo rating system",
+          "Implement a real-time PvP system with AI behavioral matchmaking",
+          "Calculate and rank players fairly through an Elo rating system and server-side anti-cheat",
           "Create a premium and fluid UI/UX experience with GSAP Animations"
         ],
         "features": [
           "Authentication System: Login, Register, Forgot Password, User Profile Management",
-          "Normal Quiz Mode: Create rooms, join via room code, waiting rooms, and live gameplay",
+          "Normal Quiz Mode: Create custom rooms, join via room code, waiting rooms, and live gameplay",
+          "Multiple Question Types: Supports multiple choice, true/false, fill-in-the-blank with image/video attachments",
           "Template Management (My Templates): Users can create, edit, and manage their own question sets",
-          "Real-time PvP System: Supports 1V1 and 2V2 modes with matchmaking and match-ready lobbies",
-          "PvP Gameplay: Real-time synchronization, speed bonus scoring, and answer locking",
-          "PvP Statistics: Match history, detailed match results, and global or topic-based leaderboards",
+          "Real-time PvP System: Supports 1v1 and 2v2 modes with AI behavioral matchmaking and match-ready lobbies",
+          "PvP Gameplay: Real-time synchronization, speed bonus scoring, answer locking, and server-side anti-cheat",
+          "PvP Statistics: Global/weekly/monthly Elo leaderboards, match history tracking, and detailed post-match statistics",
           "Admin Dashboard: Comprehensive management interface (Users, Feedback, Statistics, Categories)",
           "Quiz & PvP Management: PvP question pool management, import questions from quizzes, manage distinct PvP categories",
           "Premium Animations: Integrated GSAP library to create smooth micro-interactions during gameplay"
@@ -58,8 +59,10 @@ export const portfolioDataEN: PortfolioData = {
           "Node.js (Backend)",
           "React",
           "TypeScript",
+          "SQL Server",
+          "Socket.IO",
+          "Redis",
           "Vite",
-          "Socket.IO (Client)",
           "Tailwind CSS",
           "Shadcn UI",
           "GSAP (Animation)",
@@ -115,7 +118,7 @@ export const portfolioDataEN: PortfolioData = {
       videoUrl: "https://drive.google.com/file/d/1zrayXT4bXH46KgRGrJOgTzTqs0yrS7Xj/view?usp=sharing",
       tags: ["Web", "UI/UX", "Backend", "E-commerce"],
       details: {
-        description: "A web system that allows landlords to post rental listings, manage contracts, payments, and utilities. Tenants can search for suitable rooms, schedule viewings, and make online payments.",
+        description: "A web system applying MVC architecture and Repository Pattern that allows landlords to manage rooms, room types, amenities, images, contracts, and payments. Tenants can view room details, filter listings, book rooms, save favorites, and pay online.",
         currentStatus: "Major coursework project, completed beta version with all main features.",
         objectives: [
           "Digitize rental and room management processes",
@@ -124,9 +127,9 @@ export const portfolioDataEN: PortfolioData = {
           "Provide utility and service management tools"
         ],
         features: [
-          "Post rental listings with images",
-          "Search and filter rooms by criteria",
-          "Online room viewing scheduling",
+          "Manage rooms, room types, amenities, and room images",
+          "View room details, search and filter rooms by criteria",
+          "Online room booking / viewing schedule and favorite rooms",
           "Electronic contract management",
           "VNPay/MoMo payment integration",
           "Web wallet top-up integration",
@@ -138,6 +141,7 @@ export const portfolioDataEN: PortfolioData = {
         ],
         technologies: [
           "ASP.NET Core MVC",
+          "Repository Pattern",
           "Entity Framework Core",
           "SQL Server",
           "VNPay/MoMo API",
@@ -332,18 +336,18 @@ export const portfolioDataEN: PortfolioData = {
     {
       id: 1,
       type: "education",
-      title: "IT Engineering",
+      title: "Software Engineering",
       organization: "Ho Chi Minh City University of Technology (HUTECH)",
       period: "2021 - 11/2026",
-      description: "Studied IT fundamentals, web programming, mobile applications, databases, system analysis & design, and software testing."
+      description: "GPA: 3.5 / 4.0. Studied IT fundamentals, web programming, mobile applications, databases, system analysis & design, and software testing."
     },
     {
       id: 2,
       type: "work",
-      title: "Full Stack Intern",
+      title: "Intern Full Stack Developer",
       organization: "DUDI Software",
-      period: "03/2026 - 06/2026",
-      description: "Participated in developing frontend and backend features for web applications, working with ReactJS and Node.js."
+      period: "06/2026 - 09/2026",
+      description: "Contributed to 3 real-world projects: Cao Nguyen Xanh (company website), Con Dao Trip (tourism platform), and Mon Qua Nho (charity platform) using Node.js, React, and MongoDB. Developed core CRUD RESTful APIs, deployed applications to VPS/Vercel with Nginx & DNS domain routing, and worked in Scrum sprints."
     }
   ],
 
@@ -1326,7 +1330,7 @@ let y = 10;`
 
   stats: [
     { id: 1, value: "10+", label: "Completed Projects" },
-    { id: 2, value: "6+", label: "Certificates" },
+    { id: 2, value: "5+", label: "Certificates" },
     { id: 3, value: "6+", label: "Technologies Used" },
   ],
 };

@@ -23,17 +23,17 @@ const AboutSection = () => {
   const [cvLanguage, setCvLanguage] = useState<'vi' | 'en'>(i18n.language === 'en' ? 'en' : 'vi');
 
   const currentCvPath = cvLanguage === 'vi' 
-    ? '/cv/CV_vi_VoThanhLuan.pdf' 
-    : '/cv/CV_en_VoThanhLuan.pdf';
+    ? '/cv/CV_VN_VoThanhLuan.pdf' 
+    : '/cv/CV_EN_VoThanhLuan.pdf';
 
   const handleDownloadCV = (lang: 'vi' | 'en') => {
     const cvPath = lang === 'vi' 
-      ? '/cv/CV_vi_VoThanhLuan.pdf' 
-      : '/cv/CV_en_VoThanhLuan.pdf';
+      ? '/cv/CV_VN_VoThanhLuan.pdf' 
+      : '/cv/CV_EN_VoThanhLuan.pdf';
     
     const link = document.createElement('a');
     link.href = cvPath;
-    link.download = `CV_VO_THANH_LUAN_${lang.toUpperCase()}.pdf`;
+    link.download = lang === 'vi' ? 'CV_VN_VoThanhLuan.pdf' : 'CV_EN_VoThanhLuan.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

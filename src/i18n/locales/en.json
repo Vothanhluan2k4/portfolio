@@ -11,13 +11,13 @@
     "greeting": "Hello! 👋",
     "iam": "I am",
     "title": "Software Engineering in Vietnam",
-    "description": "I am a 4th-year Software Engineering student, always seeking ways to apply knowledge to real projects and coursework.",
+    "description": "Software Engineering student at HUTECH with 3 months of Full Stack internship experience working on real-world projects, aiming to build practical software products and grow long-term in the IT industry.",
     "viewPortfolio": "View Portfolio",
-    "downloadCV": "Download CV",
+    "downloadCV": "View CV",
     "stats": {
-      "skills": "Skills: C++, C#, Java, Python",
+      "skills": "Skills: C#, Java, JavaScript",
       "projects": "Projects: 10+ projects",
-      "achievement": "Academic: Excellent"
+      "achievement": "GPA: 3.5 / 4.0"
     }
   },
   "services": {
@@ -28,7 +28,7 @@
     "items": {
       "webDev": {
         "title": "Website Development",
-        "description": "Building websites and web applications with ASP.NET Core, PHP, REST API; focusing on clear structure, performance, and scalability."
+        "description": "Building websites and web applications with ASP.NET Core, Node.js, React, REST API; focusing on clear structure, performance, and scalability."
       },
       "mobileDev": {
         "title": "Mobile App Development",
@@ -43,7 +43,7 @@
   "about": {
     "badge": "About Me",
     "title": "Who is <accent>Vo Thanh Luan</accent>?",
-    "description": "I am a 4th-year Software Engineering student with a passion for developing web applications, mobile apps, and backend systems. During my studies, I have participated in many coursework and personal projects to apply theoretical knowledge into practice, while constantly learning new technologies to enhance my professional skills.",
+    "description": "I am a Software Engineering student at HUTECH with 3 months of Full Stack Developer internship experience working on real-world projects. I am passionate about building web applications, mobile apps, and backend systems while constantly learning new technologies to grow long-term in the IT industry.",
     "downloadCV": "View CV",
     "viewCV": "View CV",
     "skillTags": ["Business Analyst", "Web Development", "Application Development", "UI/UX Design"],
@@ -133,7 +133,7 @@
     "email": "luandangnhap@gmail.com",
     "phone": "+84 392 574 033",
     "location": "Ho Chi Minh City, Vietnam",
-    "copyright": "© 2025 Thanh Luan. All rights reserved.",
+    "copyright": "© 2026 Vo Thanh Luan. All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service"
   },

@@ -7,7 +7,7 @@ export const portfolioData: PortfolioData = {
       icon: "Code",
       title: "Website Development",
       description:
-        "Xây dựng website và ứng dụng web với ASP.NET Core, PHP, REST API; tập trung vào cấu trúc rõ ràng, hiệu năng và khả năng mở rộng.",
+        "Xây dựng website và ứng dụng web với ASP.NET Core, Node.js, React, REST API; tập trung vào cấu trúc rõ ràng, hiệu năng và khả năng mở rộng.",
     },
     {
       id: 2,
@@ -36,21 +36,22 @@ export const portfolioData: PortfolioData = {
       "demoUrl": "https://www.lunquiz.site/",
       "tags": ["React", "TypeScript", "Node.js", "UI/UX"],
       "details": {
-        "description": "LunQuiz là một nền tảng thi trắc nghiệm trực tuyến thời gian thực (real-time) với thiết kế hiện đại. Hệ thống cho phép người dùng tạo các bài trắc nghiệm, tham gia phòng chơi chung (room-based quiz), cũng như hệ thống thi đấu đối kháng (PvP) 1vs1 hoặc 2vs2 xếp hạng bằng điểm Elo kịch tính.",
-        "currentStatus": "Dự án đã hoàn thiện các tính năng cốt lõi bao gồm thi đấu thời gian thực qua WebSockets, hệ thống xếp hạng Elo, và bảng điều khiển quản trị (Admin Dashboard) mạnh mẽ.",
+        "description": "LunQuiz là nền tảng thi trắc nghiệm trực tuyến thời gian thực (real-time) với thiết kế hiện đại. Hệ thống cho phép tạo phòng tùy chỉnh, tham gia qua mã phòng và thi đấu đối kháng PvP 1vs1 hoặc 2vs2 với hệ thống xếp hạng Elo cùng AI ghép trận theo hành vi.",
+        "currentStatus": "Dự án đã hoàn thiện đầy đủ các tính năng cốt lõi bao gồm thi đấu thời gian thực qua Socket.IO & Redis, AI ghép trận theo hành vi, chống gian lận phía máy chủ, hệ thống xếp hạng Elo và bảng điều khiển quản trị (Admin Dashboard).",
         "objectives": [
           "Xây dựng nền tảng trắc nghiệm trực tuyến mượt mà và có tính tương tác cao",
-          "Triển khai hệ thống thi đấu PvP thời gian thực (Real-time PvP)",
-          "Tính toán và xếp hạng người chơi công bằng qua hệ thống điểm Elo",
+          "Triển khai hệ thống thi đấu PvP thời gian thực (Real-time PvP) với AI ghép trận theo hành vi",
+          "Tính toán và xếp hạng người chơi công bằng qua hệ thống điểm Elo & chống gian lận phía máy chủ",
           "Tạo ra trải nghiệm UI/UX cao cấp, mượt mà với GSAP Animations"
         ],
         "features": [
           "Hệ thống xác thực: Đăng nhập, Đăng ký, Quên mật khẩu, Quản lý hồ sơ người dùng",
-          "Chế độ chơi thường: Tạo phòng, tham gia bằng mã phòng (Join Room), phòng chờ (Waiting Room), và chơi game trực tiếp (Game Play)",
+          "Chế độ chơi thường: Tạo phòng tùy chỉnh, tham gia bằng mã phòng (Join Room), phòng chờ và chơi game trực tiếp",
+          "Hỗ trợ đa dạng loại câu hỏi (trắc nghiệm, đúng/sai, điền chỗ trống) và đính kèm ảnh/video",
           "Quản lý bộ đề (My Templates): Người dùng có thể tự tạo, chỉnh sửa và quản lý các bộ câu hỏi của riêng mình",
-          "Hệ thống thi đấu đối kháng PvP (Real-time): Hỗ trợ các chế độ 1V1, 2V2 với tính năng tìm trận (Matchmaking), phòng chờ thi đấu (Match Ready)",
-          "Gameplay PvP: Đồng bộ hóa thời gian thực, tính điểm thưởng tốc độ (Speed Bonus), khóa đáp án",
-          "Thống kê PvP: Lịch sử đấu (PvP History), chi tiết trận đấu (Match Detail), Bảng xếp hạng (Leaderboard) theo Elo toàn cầu hoặc theo chủ đề",
+          "Hệ thống thi đấu đối kháng PvP (Real-time): Hỗ trợ chế độ 1vs1, 2vs2 với AI ghép trận theo hành vi và phòng chờ thi đấu",
+          "Gameplay PvP: Đồng bộ hóa thời gian thực, tính điểm thưởng tốc độ (Speed Bonus) và chống gian lận phía máy chủ",
+          "Thống kê PvP: Bảng xếp hạng toàn cầu/tuần/tháng theo Elo, lưu lịch sử đấu và thống kê chi tiết sau mỗi trận",
           "Admin Dashboard: Bảng điều khiển quản lý toàn diện (Người dùng, Phản hồi, Thống kê, Phân loại)",
           "Quản trị Quiz & PvP: Quản lý ngân hàng câu hỏi PvP (Question Pool), import câu hỏi từ Quiz, quản lý các danh mục PvP riêng biệt",
           "Hoạt ảnh cao cấp: Tích hợp thư viện GSAP để tạo các micro-interactions mượt mà trong quá trình chơi"
@@ -59,8 +60,10 @@ export const portfolioData: PortfolioData = {
           "Node.js (Backend)",
           "React",
           "TypeScript",
+          "SQL Server",
+          "Socket.IO",
+          "Redis",
           "Vite",
-          "Socket.IO (Client)",
           "Tailwind CSS",
           "Shadcn UI",
           "GSAP (Animation)",
@@ -116,7 +119,7 @@ export const portfolioData: PortfolioData = {
       videoUrl: "https://drive.google.com/file/d/1zrayXT4bXH46KgRGrJOgTzTqs0yrS7Xj/view?usp=sharing",
       tags: ["Web", "UI/UX", "Backend", "E-commerce"],
       details: {
-        description: "Hệ thống web cho phép chủ trọ đăng tin cho thuê phòng, quản lý hợp đồng, thanh toán và các tiện ích. Người thuê có thể tìm kiếm phòng trọ phù hợp, đặt lịch xem phòng và thanh toán online.",
+        description: "Hệ thống web áp dụng mô hình MVC và Repository Pattern cho phép chủ trọ quản lý phòng, loại phòng, thiết bị, hình ảnh, hợp đồng và thanh toán. Người thuê có thể xem chi tiết, lọc phòng, đặt phòng, lưu phòng yêu thích và thanh toán online.",
         currentStatus: "Dự án đồ án chuyên ngành, đã hoàn thành phiên bản beta với đầy đủ chức năng chính.",
         objectives: [
           "Số hóa quy trình cho thuê và quản lý phòng trọ",
@@ -125,9 +128,9 @@ export const portfolioData: PortfolioData = {
           "Cung cấp công cụ quản lý tiện ích và dịch vụ"
         ],
         features: [
-          "Đăng tin cho thuê phòng với hình ảnh",
-          "Tìm kiếm và lọc phòng theo tiêu chí",
-          "Đặt lịch xem phòng online",
+          "Quản lý phòng, loại phòng, thiết bị và hình ảnh phòng",
+          "Xem chi tiết phòng, tìm kiếm và lọc phòng theo tiêu chí",
+          "Đặt phòng / đặt lịch xem phòng online và lưu phòng yêu thích",
           "Quản lý hợp đồng điện tử",
           "Thanh toán tích hợp VNPay/MoMo",
           "Tích hợp nạp tiền vào ví điện tử web",
@@ -139,6 +142,7 @@ export const portfolioData: PortfolioData = {
         ],
         technologies: [
           "ASP.NET Core MVC",
+          "Repository Pattern",
           "Entity Framework Core",
           "SQL Server",
           "VNPay/MoMo API",
@@ -332,18 +336,18 @@ export const portfolioData: PortfolioData = {
     {
       id: 1,
       type: "education",
-      title: "Kỹ sư Công nghệ Thông tin",
+      title: "Kỹ sư Công nghệ Phần mềm",
       organization: "Đại học Công nghệ Thành phố Hồ Chí Minh (HUTECH)",
       period: "2021 - 11/2026",
-      description: "Học các môn nền tảng CNTT, lập trình Web, ứng dụng di động, CSDL, phân tích & thiết kế hệ thống, kiểm thử phần mềm."
+      description: "GPA: 3.5 / 4.0. Học các môn nền tảng CNTT, lập trình Web, ứng dụng di động, CSDL, phân tích & thiết kế hệ thống, kiểm thử phần mềm."
     },
     {
       id: 2,
       type: "work",
-      title: "Thực tập sinh Full Stack",
-      organization: "Công ty TNHH Phần mềm DUDI",
-      period: "03/2026 - 06/2026",
-      description: "Tham gia phát triển các tính năng frontend và backend cho ứng dụng web, làm việc với ReactJS và Node.js."
+      title: "Thực tập sinh Full Stack Developer",
+      organization: "Công ty TNHH Phần mềm DUDI (DUDI Software)",
+      period: "06/2026 - 09/2026",
+      description: "Tham gia phát triển 3 dự án thực tế: Cao Nguyên Xanh (website công ty), Côn Đảo Trip (nền tảng du lịch), Món Quà Nhỏ (nền tảng từ thiện) với Node.js, React, MongoDB. Phát triển RESTful API CRUD cốt lõi, deploy lên VPS/Vercel, cấu hình Nginx & domain DNS và làm việc theo quy trình Scrum."
     }
   ],
   skills: [
@@ -1325,7 +1329,7 @@ let y = 10;`
   ],
   stats: [
     { id: 1, value: "10+", label: "Dự án hoàn thành" },
-    { id: 2, value: "6+", label: "Chứng chỉ" },
+    { id: 2, value: "5+", label: "Chứng chỉ" },
     { id: 3, value: "6+", label: "Công nghệ sử dụng" },
   ],
 };

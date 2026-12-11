@@ -18,13 +18,13 @@ const Index = () => {
         <title>Võ Thành Luận - Software Engineer</title>
         <meta
           name="description"
-          content="Võ Thành Luận is a passionate Product Designer with 8+ years of experience creating user-centered digital experiences. Specializing in UI/UX design, web development, and brand identity."
+          content="Võ Thành Luận - Software Engineer specializing in Full Stack Web Development (Node.js, React, ASP.NET Core), Mobile Apps (Flutter), and Backend Systems."
         />
         <meta
           name="keywords"
-          content="Website Developement, UI/UX Designer, Web Designer,Application Development, Portfolio, Võ Thành Luận"
+          content="Software Engineer, Full Stack Developer, Web Development, Mobile App Development, React, Node.js, ASP.NET Core, Flutter, Portfolio, Võ Thành Luận"
         />
-        <link rel="canonical" href="https://vo-thanh-luan.com" />
+        <link rel="canonical" href="https://vothanhluan-portfolio.vercel.app" />
       </Helmet>
 
       <div className="min-h-screen bg-background">
